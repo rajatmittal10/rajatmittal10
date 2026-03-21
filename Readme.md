@@ -5,7 +5,7 @@
 
 <!-- Typing Animation -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+Intelligent+Systems+%F0%9F%A4%96;ML+%7C+Deep+Learning+%7C+Computer+Vision;Turning+Data+into+Decisions+%F0%9F%93%8A;Open+to+Exciting+Opportunities+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+Intelligent+Systems+%F0%9F%A4%96;ML+%7C+Deep+Learning+%7C+Computer+Vision;Generative+AI+%7C+LangChain+%7C+RAG+Pipelines;Turning+Data+into+Decisions+%F0%9F%93%8A;Open+to+Exciting+Opportunities+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -14,6 +14,8 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rajat%20Mittal-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rajatmittalexplorer)
 [![Gmail](https://img.shields.io/badge/Gmail-rajatsci10%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajatsci10@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-rajatmittal10-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rajatmittal10)
+[![HackerRank](https://img.shields.io/badge/HackerRank-rajatsci10-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/rajatsci10)
+[![LeetCode](https://img.shields.io/badge/LeetCode-RajatMittal10-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/RajatMittal10/)
 [![Portfolio Views](https://komarev.com/ghpvc/?username=rajatmittal10&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS)](https://github.com/rajatmittal10)
 
 </div>
@@ -58,6 +60,14 @@ me.say_hi()
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+### 🧠 Generative AI & LLMs
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![RAG](https://img.shields.io/badge/RAG%20Pipelines-7C3AED?style=for-the-badge&logo=databricks&logoColor=white)
+![Fine--Tuning](https://img.shields.io/badge/LLM%20Fine--Tuning-F59E0B?style=for-the-badge&logo=pytorch&logoColor=white)
+![AI Chatbots](https://img.shields.io/badge/AI%20Chatbots-00B4D8?style=for-the-badge&logo=chatbot&logoColor=white)
 
 ### 👁️ Computer Vision
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
@@ -124,6 +134,17 @@ me.say_hi()
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=rajatmittal10&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=A78BFA&line=7C3AED&point=F59E0B" />
+</div>
+
+---
+
+## 🏆 Coding Profiles
+
+<div align="center">
+
+[![HackerRank](https://img.shields.io/badge/HackerRank-View%20Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/rajatsci10)
+[![LeetCode](https://img.shields.io/badge/LeetCode-View%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/RajatMittal10/)
+
 </div>
 
 ---
