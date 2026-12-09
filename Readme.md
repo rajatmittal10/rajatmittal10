@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Animated Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Rajat%20Mittal&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Backend%20%26%20AI%20Engineer%20%7C%20SDE%20Intern%20%40%20Celebal%20Technologies&descAlignY=58&descSize=18&animation=twinkling" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Rajat%20Mittal&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Machine%20Learning%20%7C%20Computer%20Vision%20Engineer&descAlignY=58&descSize=18&animation=fadeIn" />
 
 <!-- Typing Animation -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&multiline=false&repeat=true&width=650&lines=Backend+%26+AI+Engineer+%E2%9A%99%EF%B8%8F%F0%9F%A4%96;Node.js+%7C+Express.js+%7C+FastAPI;PostgreSQL+%7C+Prisma+%7C+MongoDB;LangChain+%7C+RAG+%7C+LLMs;Azure+Integration+Services+%E2%98%81%EF%B8%8F;Open+to+Backend+%2F+Backend+AI+roles+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Building+Intelligent+Systems+%F0%9F%A4%96;ML+%7C+Deep+Learning+%7C+Computer+Vision;Generative+AI+%7C+LangChain+%7C+RAG+Pipelines;Turning+Data+into+Decisions+%F0%9F%93%8A;Open+to+Exciting+Opportunities+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -13,95 +13,80 @@
 <!-- Social Badges -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rajat%20Mittal-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rajatmittalexplorer)
 [![Gmail](https://img.shields.io/badge/Gmail-rajatsci10%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajatsci10@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-rajatmittal10-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rajatmittal10)
 [![HackerRank](https://img.shields.io/badge/HackerRank-rajatsci10-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/rajatsci10)
 [![LeetCode](https://img.shields.io/badge/LeetCode-RajatMittal10-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/RajatMittal10/)
-<br/>
-<img src="https://komarev.com/ghpvc/?username=rajatmittal10&style=flat-square&color=blueviolet&label=PROFILE+VIEWS" />
+[![Portfolio Views](https://komarev.com/ghpvc/?username=rajatmittal10&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS)](https://github.com/rajatmittal10)
 
 </div>
 
-<!-- Animated divider -->
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
+---
 
 ## 🧠 About Me
 
-```javascript
-const rajat = {
-  name:        "Rajat Mittal",
-  role:        "Backend & AI Engineer",
-  currently:   "SDE Intern @ Celebal Technologies",
-  previously:  "ML Intern @ Probus Insurance Broker",
-  education:   "B.Tech CSE @ GEC Ajmer (2022–2026)",
-  cgpa:        8.34,
-  location:    "Jaipur, India 🇮🇳",
-  focus:       ["REST APIs", "Databases", "RAG & LLMs", "Azure"],
-  learning:    "Azure Integration Services ☁️",
-  openTo:      "Backend Engineer / Backend AI Engineer roles",
-};
+```python
+class RajatMittal:
+    def __init__(self):
+        self.name        = "Rajat Mittal"
+        self.role        = "ML Engineer & AI Developer"
+        self.education   = "B.Tech CSE @ GEC Ajmer (2022–2026)"
+        self.cgpa        = 8.00
+        self.location    = "Ajmer, Rajasthan, India 🇮🇳"
+        self.interests   = ["Computer Vision", "NLP", "MLOps", "Deep Learning"]
+        self.currently   = "Building end-to-end AI/ML pipelines"
+        self.open_to     = "Full-time roles, internships & collaborations"
+    
+    def say_hi(self):
+        print("Thanks for visiting! Let's build something intelligent together 🚀")
+
+me = RajatMittal()
+me.say_hi()
 ```
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
+---
 
-## 🚀 Tech Stack
+## 🚀 Tech Stack & Tools
 
 <div align="center">
 
-### 💻 Languages
-<img src="https://skillicons.dev/icons?i=python,js,cpp,mysql&theme=dark" />
+### 🐍 Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### ⚙️ Backend & APIs
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,prisma,postman&theme=dark" />
+### 🤖 Machine Learning & Deep Learning
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
-### 🗄️ Databases
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" />
-
-### 🤖 AI & ML
-<img src="https://skillicons.dev/icons?i=sklearn,tensorflow&theme=dark" />
-<br/>
+### 🧠 Generative AI & LLMs
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-4B0082?style=for-the-badge&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG%20Pipelines-7C3AED?style=for-the-badge&logo=databricks&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-EB5E28?style=for-the-badge&logo=python&logoColor=white)
+![Fine--Tuning](https://img.shields.io/badge/LLM%20Fine--Tuning-F59E0B?style=for-the-badge&logo=pytorch&logoColor=white)
+![AI Chatbots](https://img.shields.io/badge/AI%20Chatbots-00B4D8?style=for-the-badge&logo=chatbot&logoColor=white)
 
-### ☁️ Cloud, DevOps & Testing
-<img src="https://skillicons.dev/icons?i=azure,docker,git,github,jest&theme=dark" />
+### 👁️ Computer Vision
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white)
+
+### 🌐 Backend & APIs
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+### 🛠️ Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
-
-## 🏢 Experience
-
-<table>
-  <tr>
-    <td width="110" align="center">
-      <img src="https://img.shields.io/badge/SDE-Intern-0EA5E9?style=for-the-badge" />
-    </td>
-    <td>
-      <strong>SDE Intern (Training Phase)</strong> @ <strong>Celebal Technologies</strong><br/>
-      📅 May 2026 – Present &nbsp;|&nbsp; 📍 Jaipur<br/>
-      • Training in backend development with <strong>JavaScript · Node.js · Express.js</strong> and API testing with <strong>Jest · Supertest</strong><br/>
-      • Relational data modeling with <strong>Prisma · PostgreSQL</strong>; authentication with <strong>Passport.js · OAuth · JWT</strong><br/>
-      • Learning <strong>Azure Integration Services</strong>: App Service, API Management, Service Bus, Function Apps
-    </td>
-  </tr>
-  <tr>
-    <td width="110" align="center">
-      <img src="https://img.shields.io/badge/ML-Intern-7C3AED?style=for-the-badge" />
-    </td>
-    <td>
-      <strong>Machine Learning Intern</strong> @ <strong>Probus Insurance Broker Pvt. Ltd.</strong><br/>
-      📅 Jun 2025 – Aug 2025 &nbsp;|&nbsp; 📍 Jaipur<br/>
-      • Built <strong>OCR, NER and validation pipelines</strong> (Python, Pytesseract) to extract fields from government documents<br/>
-      • Reached <strong>89% accuracy</strong> in insurance risk prediction with Scikit-learn and XGBoost on a 3,500-row dataset<br/>
-      • Deployed RESTful ML services with <strong>FastAPI · Docker · MongoDB Atlas</strong>
-    </td>
-  </tr>
-</table>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
+---
 
 ## 💼 Featured Projects
 
@@ -109,19 +94,38 @@ const rajat = {
 
 | 🏆 Project | 🔬 Tech Stack | 📌 Highlights |
 |---|---|---|
-| 🍔 **[Food View](https://github.com/rajatmittal10/Reels-Style-Video-Food-Integration)** – Reels-style food video platform | React · Node.js · Express · MongoDB · JWT · ImageKit | Role-based access for food partners and users, cursor-paginated infinite scroll, duplicate-safe likes/saves, Zod validation, **17 API tests** |
-| 🎬 **[YouTube RAG Chatbot](https://github.com/rajatmittal10/youtube_chatbot)** | LangChain · FAISS · Hugging Face · Groq · Streamlit | Ask questions about any YouTube video from its English or Hindi transcript, with semantic search and LLaMA 3.1 |
-| 🎟️ **Ticket Booking Backend** 🚧 *In Progress* | Node.js · PostgreSQL · Prisma · Redis · Azure | Booking API with row-level locks against double-booking, async events via Azure Service Bus, Jest/Supertest coverage |
+| 🔍 **Online Fraud Detection System** | Python · XGBoost · Scikit-learn | Detects fraudulent transactions using Logistic Regression, Random Forest & XGBoost; handles class imbalance via resampling |
+| 🤟 **Real-Time Sign Language Recognition** | TensorFlow · OpenCV · MediaPipe · LSTM | Dual-model system (CNN + LSTM) translating static ASL alphabets & dynamic word gestures from live webcam feed |
+| 🖼️ **Image Caption Generator** | CNN · LSTM · NLP · Flickr Dataset | Generates natural language captions for images using CNN feature extraction + LSTM sequence model |
 
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
+---
+
+## 🏢 Experience
+
+<table>
+  <tr>
+    <td width="80" align="center">
+      <img src="https://img.shields.io/badge/ML-Intern-7C3AED?style=for-the-badge" />
+    </td>
+    <td>
+      <strong>Machine Learning Intern</strong> @ <strong>Probus Insurance Broker Pvt. Ltd.</strong><br/>
+      📅 Jun 2025 – Aug 2025 &nbsp;|&nbsp; 📍 Jaipur, Rajasthan<br/>
+      • Built end-to-end AI pipelines for government document processing (OCR + pattern recognition)<br/>
+      • Trained ML models for insurance risk assessment & personalized policy recommendation<br/>
+      • Deployed RESTful ML services with <strong>FastAPI · MongoDB · Docker</strong>
+    </td>
+  </tr>
+</table>
+
+---
 
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=rajatmittal10&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajatmittal10&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=rajatmittal10&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajatmittal10&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 </div>
 
 <div align="center">
@@ -129,53 +133,62 @@ const rajat = {
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rajatmittal10&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=A78BFA&line=7C3AED&point=F59E0B&area=true" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rajatmittal10&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=A78BFA&line=7C3AED&point=F59E0B" />
 </div>
+
+---
+
+## 🏆 Coding Profiles
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rajatmittal10&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" />
+
+[![HackerRank](https://img.shields.io/badge/HackerRank-View%20Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/rajatsci10)
+[![LeetCode](https://img.shields.io/badge/LeetCode-View%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/RajatMittal10/)
+
 </div>
 
-<!-- Contribution snake animation (generated by .github/workflows/snake.yml) -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rajatmittal10/rajatmittal10/output/github-snake-dark.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/rajatmittal10/rajatmittal10/output/github-snake.svg" />
-  </picture>
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
+---
 
 ## 🎓 Education & Certifications
 
-🏫 **Government Engineering College, Ajmer** — B.Tech in CSE (2022–2026) | CGPA: **8.34**
+🏫 **Government Engineering College, Ajmer** — B.Tech in CSE (2022–2026) | CGPA: **8.00**
 
-📜 **Certifications & Achievements**
-- ✅ [HackerRank Python](https://www.hackerrank.com/certificates/44788179d571)
-- ✅ [HackerRank SQL](https://www.hackerrank.com/certificates/66e15e441822)
-- ✅ [HP LIFE: AI for Business Professionals](https://life.hp.com/certificate/c3380c3d-b687-48d1-aae1-0d95299be6b4)
-- ✅ GDG Solution Challenge 2025
-- 🏅 Kaggle churn prediction: **0.91538 ROC-AUC**, top **29%** of 4,100+ participants
+📜 **Certifications:**
+- ✅ Python — HackerRank Certified
+- ✅ Java — HackerRank Certified
+- ✅ AI & ML Seminar — Rajasthan Center for Advanced Technology (RCAT)
 
-## 🏅 Leadership
+---
 
-> 🎯 **Event Manager & Treasurer**, Programming & Competitive Coding Club (PCC), GEC Ajmer
-> Organized **5+ coding workshops** for **200+ participants** and managed the club budget.
+## 🏅 Leadership & Achievements
 
-## 🔥 Currently Working On
+> 🎯 **Event Manager & Treasurer** — Programming & Competitive Coding Club (PCC), GEC Ajmer  
+> Organized **5+ coding workshops** attended by **200+ participants** and managed club budget.
 
-- ⚙️ Building a **Ticket Booking backend** with Node.js, PostgreSQL, Prisma and Azure Service Bus
-- ☁️ Going deeper into **Azure Integration Services**
-- 🤖 Building backend services around **LLMs and RAG**
+---
+
+## 🔥 What I'm Currently Working On
+
+- 🧪 Deepening expertise in **LLMs, RAG pipelines, and Generative AI**
+- 🛠️ Building scalable MLOps workflows
+- 📚 Exploring advanced **Computer Vision** and **NLP** architectures
+
+---
 
 <div align="center">
 
-### 💬 Let's Connect!
+### 💬 Let's Connect & Collaborate!
+
+> *"The goal of AI is not to replace human intelligence, but to amplify it."*
 
 [![LinkedIn](https://img.shields.io/badge/-Let's%20Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rajatmittalexplorer)
 [![Email](https://img.shields.io/badge/-Send%20me%20an%20Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajatsci10@gmail.com)
 
+<br/>
+
 <!-- Footer Wave -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&animation=twinkling" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" />
 
 </div>
+
+so this is my github  readme of my profile which is very old improvise this to the current skills of mine and current designation i have but dont paste my phone no and all only change the current skills and designation and projects and all
