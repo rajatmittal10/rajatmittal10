@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="395" viewBox="0 0 1000 395" role="img" aria-label="Terminal: whoami, Rajat Mittal, Backend and AI Engineer">
+<style>
+  .s { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; } .m { font-family: 'Cascadia Code', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace; font-size: 16px; }
+  .blink { animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+</style>
+<defs><linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14112b"/><stop offset="1" stop-color="#0d0b1e"/></linearGradient></defs>
+<rect x="1" y="1" width="998" height="393" rx="16" fill="url(#win)" stroke="#2e2a5a" stroke-width="2"/>
+<path d="M 1 17 a 16 16 0 0 1 16 -16 h 966 a 16 16 0 0 1 16 16 v 23 h -998 z" fill="#1b1838"/>
+<circle cx="24" cy="21" r="6.5" fill="#ff5f57"/>
+<circle cx="46" cy="21" r="6.5" fill="#febc2e"/>
+<circle cx="68" cy="21" r="6.5" fill="#28c840"/>
+<text x="500.0" y="26" text-anchor="middle" class="m" font-size="13" fill="#94a3b8" style="font-size:13px">rajat@dev: ~/profile</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0175;0.02;0.96;0.975;1" dur="20.0s" repeatCount="indefinite"/>
+<text x="26" y="78" class="m"><tspan fill="#4ade80" font-weight="700">rajat@dev</tspan><tspan fill="#94a3b8">:</tspan><tspan fill="#60a5fa" font-weight="700">~</tspan><tspan fill="#e5e7eb">$</tspan></text>
+<clipPath id="c0"><rect x="151.45" y="60" width="0" height="24"><animate attributeName="width" values="0;0;64;64;0" keyTimes="0;0.03;0.06;0.96;1" dur="20.0s" repeatCount="indefinite"/></rect></clipPath>
+<g clip-path="url(#c0)"><text x="151.45" y="78" class="m" fill="#f8fafc">whoami</text></g>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.075;0.0775;0.96;0.975;1" dur="20.0s" repeatCount="indefinite"/><text x="26" y="105" class="m"><tspan fill="#f8fafc">Rajat Mittal · Backend &amp; AI Engineer · Jaipur, India</tspan></text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1175;0.12;0.96;0.975;1" dur="20.0s" repeatCount="indefinite"/>
+<text x="26" y="132" class="m"><tspan fill="#4ade80" font-weight="700">rajat@dev</tspan><tspan fill="#94a3b8">:</tspan><tspan fill="#60a5fa" font-weight="700">~</tspan><tspan fill="#e5e7eb">$</tspan></text>
+<clipPath id="c2"><rect x="151.45" y="114" width="0" height="24"><animate attributeName="width" values="0;0;151;151;0" keyTimes="0;0.13;0.16;0.96;1" dur="20.0s" repeatCount="indefinite"/></rect></clipPath>
+<g clip-path="url(#c2)"><text x="151.45" y="132" class="m" fill="#f8fafc">cat profile.yml</text></g>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.18;0.1825;0.96;0.975;1" dur="20.0s" repeatCount="indefinite"/><text x="26" y="159" class="m" xml:space="preserve"><tspan fill="#c4b5fd">education </tspan><tspan fill="#64748b">: </tspan><tspan fill="#e5e7eb">B.Tech CSE · GEC Ajmer · 2022–2026 · CGPA 8.34</tspan></text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1925;0.195;0.96;0.975;1" dur="20.0s" repeatCount="indefinite"/><text x="26" y="186" class="m" xml:space="preserve"><tspan fill="#c4b5fd">experience</tspan><tspan fill="#64748b">: </tspan><tspan fill="#e5e7eb">SDE Intern @ Celebal Technologies · ML Intern @ Probus Insurance</tspan></text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.205;0.2075;0.96;0.975;1" dur="20.0s" repeatCount="indefinite"/><text x="26" y="213" class="m" xml:space="preserve"><tspan fill="#c4b5fd">building  </tspan><tspan fill="#64748b">: </tspan><tspan fill="#e5e7eb">Node.js backends · PostgreSQL · RAG and OCR pipelines</tspan></text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2175;0.22;0.96;0.975;1" dur="20.0s" repeatCount="indefinite"/><text x="26" y="240" class="m" xml:space="preserve"><tspan fill="#c4b5fd">learning  </tspan><tspan fill="#64748b">: </tspan><tspan fill="#e5e7eb">Azure Integration Services · System design</tspan></text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.23;0.2325;0.96;0.975;1" dur="20.0s" repeatCount="indefinite"/><text x="26" y="267" class="m" xml:space="preserve"><tspan fill="#c4b5fd">open_to   </tspan><tspan fill="#64748b">: </tspan><tspan fill="#e5e7eb">Backend / Backend AI Engineer roles 🚀</tspan></text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.2825;0.285;0.96;0.975;1" dur="20.0s" repeatCount="indefinite"/>
+<text x="26" y="294" class="m"><tspan fill="#4ade80" font-weight="700">rajat@dev</tspan><tspan fill="#94a3b8">:</tspan><tspan fill="#60a5fa" font-weight="700">~</tspan><tspan fill="#e5e7eb">$</tspan></text>
+<clipPath id="c8"><rect x="151.45" y="276" width="0" height="24"><animate attributeName="width" values="0;0;122;122;0" keyTimes="0;0.295;0.325;0.96;1" dur="20.0s" repeatCount="indefinite"/></rect></clipPath>
+<g clip-path="url(#c8)"><text x="151.45" y="294" class="m" fill="#f8fafc">ls projects/</text></g>
+</g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.34;0.3425;0.96;0.975;1" dur="20.0s" repeatCount="indefinite"/><text x="26" y="321" class="m"><tspan fill="#fbbf24">Dukaandar360/</tspan><tspan fill="#94a3b8">    </tspan><tspan fill="#a78bfa">FoodView/</tspan><tspan fill="#94a3b8">    </tspan><tspan fill="#22d3ee">YouTube-RAG-Chatbot/</tspan></text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3675;0.37;0.96;0.975;1" dur="20.0s" repeatCount="indefinite"/>
+<text x="26" y="348" class="m"><tspan fill="#4ade80" font-weight="700">rajat@dev</tspan><tspan fill="#94a3b8">:</tspan><tspan fill="#60a5fa" font-weight="700">~</tspan><tspan fill="#e5e7eb">$</tspan></text>
+<rect x="151.45" y="333" width="9" height="19" fill="#a78bfa" class="blink"/>
+</g>
+</svg>

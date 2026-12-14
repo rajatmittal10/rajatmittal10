@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="280" viewBox="0 0 490 280" role="img" aria-label="Food View">
+<style>
+  .s { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; } .m { font-family: 'Cascadia Code', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace; }
+  .arrow { animation: nudge 1.2s ease-in-out infinite; }
+  @keyframes nudge { 0%,100% { transform: translateX(0); } 50% { transform: translateX(5px); } }
+  @keyframes pop { 0%,100% { transform: scale(1); } 50% { transform: scale(1.35); } }
+  @keyframes bob { 0%,100% { opacity: .35; } 50% { opacity: 1; } }
+</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0b1e"/><stop offset="1" stop-color="#1b1640"/></linearGradient>
+  <radialGradient id="spot" cx=".85" cy=".45" r=".55"><stop offset="0" stop-color="#ec4899" stop-opacity=".25"/><stop offset="1" stop-color="#ec4899" stop-opacity="0"/></radialGradient>
+  <clipPath id="f"><rect width="490" height="280" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#f)"><rect width="490" height="280" fill="url(#bg)"/><rect width="490" height="280" fill="url(#spot)"/>
+<rect x="0" y="0" width="490" height="4" fill="#ec4899"/>
+<text x="28" y="62" class="s" font-size="27" font-weight="800" fill="#ffffff" letter-spacing="-.5">Food View</text>
+<text x="28" y="92" class="s" font-size="14.5" fill="#cbd5e1">Reels-style food video platform</text>
+<text x="28" y="112" class="s" font-size="14.5" fill="#cbd5e1">with likes, saves and comments</text>
+<rect x="28" y="132" width="144" height="25" rx="12.5" fill="#ffffff" fill-opacity=".07" stroke="#ec4899" stroke-opacity=".55"/><text x="100" y="149" text-anchor="middle" class="s" font-size="12" font-weight="700" fill="#e9d5ff">Cursor pagination</text>
+<rect x="28" y="165" width="108" height="25" rx="12.5" fill="#ffffff" fill-opacity=".07" stroke="#ec4899" stroke-opacity=".55"/><text x="82" y="182" text-anchor="middle" class="s" font-size="12" font-weight="700" fill="#e9d5ff">17 API tests</text>
+<rect x="28" y="198" width="144" height="25" rx="12.5" fill="#ffffff" fill-opacity=".07" stroke="#ec4899" stroke-opacity=".55"/><text x="100" y="215" text-anchor="middle" class="s" font-size="12" font-weight="700" fill="#e9d5ff">Role-based access</text>
+<text x="28" y="254" class="m" font-size="11.5" fill="#94a3b8">React · Node.js · MongoDB · JWT · ImageKit</text>
+<rect x="330" y="30" width="128" height="200" rx="18" fill="#0a0818" stroke="#3b3470" stroke-width="3"/>
+<clipPath id="scr"><rect x="337" y="37" width="114" height="186" rx="12"/></clipPath>
+<g clip-path="url(#scr)"><g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 -186;0 -186;0 -372;0 -372;0 -558" keyTimes="0;.22;.33;.55;.66;.88;1" dur="7.5s" repeatCount="indefinite"/>
+<rect x="337" y="37" width="114" height="186" fill="#f97316" fill-opacity=".28"/>
+<text x="394.0" y="137" text-anchor="middle" font-size="54">🍕</text>
+<rect x="346" y="187" width="70" height="7" rx="3.5" fill="#ffffff" fill-opacity=".55"/><rect x="346" y="200" width="46" height="6" rx="3" fill="#ffffff" fill-opacity=".35"/>
+<rect x="337" y="223" width="114" height="186" fill="#ec4899" fill-opacity=".28"/>
+<text x="394.0" y="323" text-anchor="middle" font-size="54">🍔</text>
+<rect x="346" y="373" width="70" height="7" rx="3.5" fill="#ffffff" fill-opacity=".55"/><rect x="346" y="386" width="46" height="6" rx="3" fill="#ffffff" fill-opacity=".35"/>
+<rect x="337" y="409" width="114" height="186" fill="#8b5cf6" fill-opacity=".28"/>
+<text x="394.0" y="509" text-anchor="middle" font-size="54">🍜</text>
+<rect x="346" y="559" width="70" height="7" rx="3.5" fill="#ffffff" fill-opacity=".55"/><rect x="346" y="572" width="46" height="6" rx="3" fill="#ffffff" fill-opacity=".35"/>
+<rect x="337" y="595" width="114" height="186" fill="#f97316" fill-opacity=".28"/>
+<text x="394.0" y="695" text-anchor="middle" font-size="54">🍕</text>
+<rect x="346" y="745" width="70" height="7" rx="3.5" fill="#ffffff" fill-opacity=".55"/><rect x="346" y="758" width="46" height="6" rx="3" fill="#ffffff" fill-opacity=".35"/>
+</g></g>
+<g style="transform-origin:438px 140px; animation: pop 1.25s ease-in-out infinite"><text x="438" y="146" text-anchor="middle" font-size="20">❤️</text></g>
+<text x="438" y="176" text-anchor="middle" font-size="17">💬</text><text x="438" y="204" text-anchor="middle" font-size="17">🔖</text>
+<g class="arrow"><text x="462" y="254" text-anchor="end" class="s" font-size="13" font-weight="700" fill="#ec4899">View repo →</text></g>
+</g></svg>

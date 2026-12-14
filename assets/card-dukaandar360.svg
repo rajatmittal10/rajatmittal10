@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Dukaandar360: all-in-one shop app for Indian businesses">
+<style>
+  .s { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; } .m { font-family: 'Cascadia Code', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace; }
+  .glow { animation: glow 2.4s ease-in-out infinite; }
+  .arrow { animation: nudge 1.2s ease-in-out infinite; }
+  .coin { animation: float 4s ease-in infinite; opacity: 0; }
+  @keyframes glow { 0%,100% { opacity: .5; } 50% { opacity: 1; } }
+  @keyframes nudge { 0%,100% { transform: translateX(0); } 50% { transform: translateX(6px); } }
+  @keyframes float { 0% { opacity: 0; transform: translateY(0); } 20% { opacity: .9; } 100% { opacity: 0; transform: translateY(-120px); } }
+</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#1a1436"/></linearGradient>
+  <radialGradient id="spot" cx=".78" cy=".5" r=".45"><stop offset="0" stop-color="#ff8a1f" stop-opacity=".25"/><stop offset="1" stop-color="#ff8a1f" stop-opacity="0"/></radialGradient>
+  <linearGradient id="brand" x1="0" x2="1"><stop offset="0" stop-color="#ffb347"/><stop offset="1" stop-color="#ff6a00"/></linearGradient>
+  <clipPath id="f"><rect width="1000" height="300" rx="22"/></clipPath>
+  <clipPath id="paper"><rect x="726" y="62" width="230" height="0"><animate attributeName="height" values="0;220;220;0" keyTimes="0;.3;.9;1" dur="8s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+<g clip-path="url(#f)"><rect width="1000" height="300" fill="url(#bg)"/><rect width="1000" height="300" fill="url(#spot)"/>
+<rect x="0" y="0" width="40" height="16" fill="#ff7a00"/><circle cx="20" cy="16" r="20" fill="#ff7a00" transform="scale(1 .5) translate(0 16)"/>
+<rect x="40" y="0" width="40" height="16" fill="#fff4e6"/><circle cx="60" cy="16" r="20" fill="#fff4e6" transform="scale(1 .5) translate(0 16)"/>
+<rect x="80" y="0" width="40" height="16" fill="#ff7a00"/><circle cx="100" cy="16" r="20" fill="#ff7a00" transform="scale(1 .5) translate(0 16)"/>
+<rect x="120" y="0" width="40" height="16" fill="#fff4e6"/><circle cx="140" cy="16" r="20" fill="#fff4e6" transform="scale(1 .5) translate(0 16)"/>
+<rect x="160" y="0" width="40" height="16" fill="#ff7a00"/><circle cx="180" cy="16" r="20" fill="#ff7a00" transform="scale(1 .5) translate(0 16)"/>
+<rect x="200" y="0" width="40" height="16" fill="#fff4e6"/><circle cx="220" cy="16" r="20" fill="#fff4e6" transform="scale(1 .5) translate(0 16)"/>
+<rect x="240" y="0" width="40" height="16" fill="#ff7a00"/><circle cx="260" cy="16" r="20" fill="#ff7a00" transform="scale(1 .5) translate(0 16)"/>
+<rect x="280" y="0" width="40" height="16" fill="#fff4e6"/><circle cx="300" cy="16" r="20" fill="#fff4e6" transform="scale(1 .5) translate(0 16)"/>
+<rect x="320" y="0" width="40" height="16" fill="#ff7a00"/><circle cx="340" cy="16" r="20" fill="#ff7a00" transform="scale(1 .5) translate(0 16)"/>
+<rect x="360" y="0" width="40" height="16" fill="#fff4e6"/><circle cx="380" cy="16" r="20" fill="#fff4e6" transform="scale(1 .5) translate(0 16)"/>
+<rect x="400" y="0" width="40" height="16" fill="#ff7a00"/><circle cx="420" cy="16" r="20" fill="#ff7a00" transform="scale(1 .5) translate(0 16)"/>
+<rect x="440" y="0" width="40" height="16" fill="#fff4e6"/><circle cx="460" cy="16" r="20" fill="#fff4e6" transform="scale(1 .5) translate(0 16)"/>
+<rect x="480" y="0" width="40" height="16" fill="#ff7a00"/><circle cx="500" cy="16" r="20" fill="#ff7a00" transform="scale(1 .5) translate(0 16)"/>
+<rect x="520" y="0" width="40" height="16" fill="#fff4e6"/><circle cx="540" cy="16" r="20" fill="#fff4e6" transform="scale(1 .5) translate(0 16)"/>
+<rect x="560" y="0" width="40" height="16" fill="#ff7a00"/><circle cx="580" cy="16" r="20" fill="#ff7a00" transform="scale(1 .5) translate(0 16)"/>
+<rect x="600" y="0" width="40" height="16" fill="#fff4e6"/><circle cx="620" cy="16" r="20" fill="#fff4e6" transform="scale(1 .5) translate(0 16)"/>
+<rect x="640" y="0" width="40" height="16" fill="#ff7a00"/><circle cx="660" cy="16" r="20" fill="#ff7a00" transform="scale(1 .5) translate(0 16)"/>
+<rect x="680" y="0" width="40" height="16" fill="#fff4e6"/><circle cx="700" cy="16" r="20" fill="#fff4e6" transform="scale(1 .5) translate(0 16)"/>
+<rect x="720" y="0" width="40" height="16" fill="#ff7a00"/><circle cx="740" cy="16" r="20" fill="#ff7a00" transform="scale(1 .5) translate(0 16)"/>
+<rect x="760" y="0" width="40" height="16" fill="#fff4e6"/><circle cx="780" cy="16" r="20" fill="#fff4e6" transform="scale(1 .5) translate(0 16)"/>
+<rect x="800" y="0" width="40" height="16" fill="#ff7a00"/><circle cx="820" cy="16" r="20" fill="#ff7a00" transform="scale(1 .5) translate(0 16)"/>
+<rect x="840" y="0" width="40" height="16" fill="#fff4e6"/><circle cx="860" cy="16" r="20" fill="#fff4e6" transform="scale(1 .5) translate(0 16)"/>
+<rect x="880" y="0" width="40" height="16" fill="#ff7a00"/><circle cx="900" cy="16" r="20" fill="#ff7a00" transform="scale(1 .5) translate(0 16)"/>
+<rect x="920" y="0" width="40" height="16" fill="#fff4e6"/><circle cx="940" cy="16" r="20" fill="#fff4e6" transform="scale(1 .5) translate(0 16)"/>
+<rect x="960" y="0" width="40" height="16" fill="#ff7a00"/><circle cx="980" cy="16" r="20" fill="#ff7a00" transform="scale(1 .5) translate(0 16)"/>
+<rect x="1000" y="0" width="40" height="16" fill="#fff4e6"/><circle cx="1020" cy="16" r="20" fill="#fff4e6" transform="scale(1 .5) translate(0 16)"/>
+<rect x="40" y="56" width="96" height="26" rx="13" fill="#f59e0b" fill-opacity=".15" stroke="#f59e0b"/><text x="88" y="74" text-anchor="middle" class="s" font-size="12" font-weight="800" fill="#fbbf24" letter-spacing="1.5">FEATURED</text>
+<text x="38" y="134" class="s" font-size="48" font-weight="800" fill="#ffffff" letter-spacing="-1">Dukaandar<tspan fill="url(#brand)">360</tspan></text>
+<text x="40" y="166" class="s" font-size="17" fill="#cbd5e1">All-in-one shop app for Indian businesses: GST billing, stock,</text>
+<text x="40" y="189" class="s" font-size="17" fill="#cbd5e1">udhaar, purchases, staff payroll and profit, in 10 languages.</text>
+<rect x="40" y="208" width="115" height="28" rx="14.0" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".18"/>
+<text x="98" y="226.7" text-anchor="middle" class="s" font-size="13" font-weight="700" fill="#fde68a">60 REST APIs</text>
+<rect x="163.2" y="208" width="115" height="28" rx="14.0" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".18"/>
+<text x="221" y="226.7" text-anchor="middle" class="s" font-size="13" font-weight="700" fill="#fde68a">23 DB tables</text>
+<rect x="286.4" y="208" width="115" height="28" rx="14.0" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".18"/>
+<text x="344" y="226.7" text-anchor="middle" class="s" font-size="13" font-weight="700" fill="#fde68a">10 languages</text>
+<rect x="409.59999999999997" y="208" width="123" height="28" rx="14.0" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".18"/>
+<text x="471" y="226.7" text-anchor="middle" class="s" font-size="13" font-weight="700" fill="#fde68a">Tesseract OCR</text>
+<text x="40" y="268" class="m" font-size="13" fill="#94a3b8">React · TypeScript · Express · PostgreSQL · Prisma</text>
+<g class="arrow"><text x="560" y="268" class="s" font-size="14" font-weight="700" fill="#fbbf24">View repo →</text></g>
+<rect x="712" y="48" width="258" height="18" rx="9" fill="#1f2937" stroke="#374151"/><circle cx="956" cy="57" r="3.5" fill="#22c55e" class="glow"/>
+<g clip-path="url(#paper)">
+<path d="M 732 62 L 950 62 L 950 280 L 945 282 L 935 276 L 925 282 L 915 276 L 905 282 L 895 276 L 885 282 L 875 276 L 865 282 L 855 276 L 845 282 L 835 276 L 825 282 L 815 276 L 805 282 L 795 276 L 785 282 L 775 276 L 765 282 L 755 276 L 745 282 L 735 276 L 732 280 Z" fill="#fffdf7"/>
+<text x="841" y="88" text-anchor="middle" class="m" font-size="12" font-weight="700" fill="#111827">TAX INVOICE</text>
+<line x1="746" y1="98" x2="936" y2="98" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<text x="746" y="118" class="m" font-size="12" fill="#1f2937">Basmati Rice</text><text x="936" y="118" text-anchor="end" class="m" font-size="12" fill="#1f2937">₹620.00</text>
+<text x="746" y="138" class="m" font-size="12" fill="#1f2937">Sunflower Oil</text><text x="936" y="138" text-anchor="end" class="m" font-size="12" fill="#1f2937">₹155.00</text>
+<text x="746" y="158" class="m" font-size="12" fill="#1f2937">Biscuits</text><text x="936" y="158" text-anchor="end" class="m" font-size="12" fill="#1f2937">₹ 10.00</text>
+<line x1="746" y1="168" x2="936" y2="168" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<text x="746" y="190" class="m" font-size="14" font-weight="800" fill="#111827">TOTAL</text><text x="936" y="190" text-anchor="end" class="m" font-size="14" font-weight="800" fill="#111827">₹785.00</text>
+<text x="746" y="208" class="m" font-size="10" fill="#6b7280">incl. GST ₹37.38</text>
+<rect x="781" y="222" width="120" height="26" rx="13" fill="#dcfce7"/><text x="841" y="240" text-anchor="middle" class="s" font-size="12" font-weight="700" fill="#15803d">✓ Paid via UPI</text>
+</g>
+<g class="coin" style="animation-delay:0s"><circle cx="704" cy="270" r="13" fill="url(#brand)"/><text x="704" y="275" text-anchor="middle" class="s" font-size="14" font-weight="800" fill="#7c2d12">₹</text></g>
+<g class="coin" style="animation-delay:1.4s"><circle cx="984" cy="270" r="13" fill="url(#brand)"/><text x="984" y="275" text-anchor="middle" class="s" font-size="14" font-weight="800" fill="#7c2d12">₹</text></g>
+<g class="coin" style="animation-delay:2.7s"><circle cx="704" cy="270" r="13" fill="url(#brand)"/><text x="704" y="275" text-anchor="middle" class="s" font-size="14" font-weight="800" fill="#7c2d12">₹</text></g>
+</g></svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Thanks for visiting">
+<style>.s { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; } .w1 { animation: slide 9s linear infinite; } .w2 { animation: slide 14s linear infinite reverse; } @keyframes slide { to { transform: translateX(-600px); } } .t { animation: fade 2s ease-in-out infinite alternate; } @keyframes fade { from { opacity: .6; } to { opacity: 1; } }</style>
+<path class="w2" d="M 0 70 Q 150 48 300 70 Q 450 92 600 70 Q 750 48 900 70 Q 1050 92 1200 70 Q 1350 48 1500 70 Q 1650 92 1800 70 L 1800 150 L 0 150 Z" fill="#7c3aed" fill-opacity="0.35"/>
+<path class="w1" d="M 0 84 Q 150 66 300 84 Q 450 102 600 84 Q 750 66 900 84 Q 1050 102 1200 84 Q 1350 66 1500 84 Q 1650 102 1800 84 L 1800 150 L 0 150 Z" fill="#302b63" fill-opacity="0.9"/>
+<text x="600" y="128" text-anchor="middle" class="s t" font-size="17" font-weight="700" fill="#e9d5ff" letter-spacing=".5">Thanks for visiting · Let’s build something great together 🚀</text>
+</svg>
