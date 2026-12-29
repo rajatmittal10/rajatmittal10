@@ -1,22 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Dukaandar360: all-in-one shop app for Indian businesses">
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="280" viewBox="0 0 490 280" role="img" aria-label="Dukaandar360">
 <style>
   .s { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; } .m { font-family: 'Cascadia Code', 'Fira Code', Consolas, 'SFMono-Regular', Menlo, monospace; }
-  .glow { animation: glow 2.4s ease-in-out infinite; }
   .arrow { animation: nudge 1.2s ease-in-out infinite; }
-  .coin { animation: float 4s ease-in infinite; opacity: 0; }
-  @keyframes glow { 0%,100% { opacity: .5; } 50% { opacity: 1; } }
-  @keyframes nudge { 0%,100% { transform: translateX(0); } 50% { transform: translateX(6px); } }
-  @keyframes float { 0% { opacity: 0; transform: translateY(0); } 20% { opacity: .9; } 100% { opacity: 0; transform: translateY(-120px); } }
+  @keyframes nudge { 0%,100% { transform: translateX(0); } 50% { transform: translateX(5px); } }
+  @keyframes pop { 0%,100% { transform: scale(1); } 50% { transform: scale(1.35); } }
+  @keyframes bob { 0%,100% { opacity: .35; } 50% { opacity: 1; } }
+  .glow { animation: bob 2.4s ease-in-out infinite; }
 </style>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#1a1436"/></linearGradient>
-  <radialGradient id="spot" cx=".78" cy=".5" r=".45"><stop offset="0" stop-color="#ff8a1f" stop-opacity=".25"/><stop offset="1" stop-color="#ff8a1f" stop-opacity="0"/></radialGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0b1e"/><stop offset="1" stop-color="#1b1640"/></linearGradient>
+  <radialGradient id="spot" cx=".85" cy=".45" r=".55"><stop offset="0" stop-color="#ff8a1f" stop-opacity=".25"/><stop offset="1" stop-color="#ff8a1f" stop-opacity="0"/></radialGradient>
+  <clipPath id="f"><rect width="490" height="280" rx="20"/></clipPath>
   <linearGradient id="brand" x1="0" x2="1"><stop offset="0" stop-color="#ffb347"/><stop offset="1" stop-color="#ff6a00"/></linearGradient>
-  <clipPath id="f"><rect width="1000" height="300" rx="22"/></clipPath>
   <clipPath id="paper"><rect x="726" y="62" width="230" height="0"><animate attributeName="height" values="0;220;220;0" keyTimes="0;.3;.9;1" dur="8s" repeatCount="indefinite"/></rect></clipPath>
 </defs>
-<g clip-path="url(#f)"><rect width="1000" height="300" fill="url(#bg)"/><rect width="1000" height="300" fill="url(#spot)"/>
-<rect x="0" y="0" width="40" height="16" fill="#ff7a00"/><circle cx="20" cy="16" r="20" fill="#ff7a00" transform="scale(1 .5) translate(0 16)"/>
+<g clip-path="url(#f)"><rect width="490" height="280" fill="url(#bg)"/><rect width="490" height="280" fill="url(#spot)"/>
+<g transform="scale(.6)"><rect x="0" y="0" width="40" height="16" fill="#ff7a00"/><circle cx="20" cy="16" r="20" fill="#ff7a00" transform="scale(1 .5) translate(0 16)"/>
 <rect x="40" y="0" width="40" height="16" fill="#fff4e6"/><circle cx="60" cy="16" r="20" fill="#fff4e6" transform="scale(1 .5) translate(0 16)"/>
 <rect x="80" y="0" width="40" height="16" fill="#ff7a00"/><circle cx="100" cy="16" r="20" fill="#ff7a00" transform="scale(1 .5) translate(0 16)"/>
 <rect x="120" y="0" width="40" height="16" fill="#fff4e6"/><circle cx="140" cy="16" r="20" fill="#fff4e6" transform="scale(1 .5) translate(0 16)"/>
@@ -42,21 +41,15 @@
 <rect x="920" y="0" width="40" height="16" fill="#fff4e6"/><circle cx="940" cy="16" r="20" fill="#fff4e6" transform="scale(1 .5) translate(0 16)"/>
 <rect x="960" y="0" width="40" height="16" fill="#ff7a00"/><circle cx="980" cy="16" r="20" fill="#ff7a00" transform="scale(1 .5) translate(0 16)"/>
 <rect x="1000" y="0" width="40" height="16" fill="#fff4e6"/><circle cx="1020" cy="16" r="20" fill="#fff4e6" transform="scale(1 .5) translate(0 16)"/>
-<rect x="40" y="56" width="96" height="26" rx="13" fill="#f59e0b" fill-opacity=".15" stroke="#f59e0b"/><text x="88" y="74" text-anchor="middle" class="s" font-size="12" font-weight="800" fill="#fbbf24" letter-spacing="1.5">FEATURED</text>
-<text x="38" y="134" class="s" font-size="48" font-weight="800" fill="#ffffff" letter-spacing="-1">Dukaandar<tspan fill="url(#brand)">360</tspan></text>
-<text x="40" y="166" class="s" font-size="17" fill="#cbd5e1">All-in-one shop app for Indian businesses: GST billing, stock,</text>
-<text x="40" y="189" class="s" font-size="17" fill="#cbd5e1">udhaar, purchases, staff payroll and profit, in 10 languages.</text>
-<rect x="40" y="208" width="115" height="28" rx="14.0" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".18"/>
-<text x="98" y="226.7" text-anchor="middle" class="s" font-size="13" font-weight="700" fill="#fde68a">60 REST APIs</text>
-<rect x="163.2" y="208" width="115" height="28" rx="14.0" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".18"/>
-<text x="221" y="226.7" text-anchor="middle" class="s" font-size="13" font-weight="700" fill="#fde68a">23 DB tables</text>
-<rect x="286.4" y="208" width="115" height="28" rx="14.0" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".18"/>
-<text x="344" y="226.7" text-anchor="middle" class="s" font-size="13" font-weight="700" fill="#fde68a">10 languages</text>
-<rect x="409.59999999999997" y="208" width="123" height="28" rx="14.0" fill="#ffffff" fill-opacity=".07" stroke="#ffffff" stroke-opacity=".18"/>
-<text x="471" y="226.7" text-anchor="middle" class="s" font-size="13" font-weight="700" fill="#fde68a">Tesseract OCR</text>
-<text x="40" y="268" class="m" font-size="13" fill="#94a3b8">React · TypeScript · Express · PostgreSQL · Prisma</text>
-<g class="arrow"><text x="560" y="268" class="s" font-size="14" font-weight="700" fill="#fbbf24">View repo →</text></g>
-<rect x="712" y="48" width="258" height="18" rx="9" fill="#1f2937" stroke="#374151"/><circle cx="956" cy="57" r="3.5" fill="#22c55e" class="glow"/>
+</g>
+<text x="28" y="66" class="s" font-size="27" font-weight="800" fill="#ffffff" letter-spacing="-.5">Dukaandar<tspan fill="url(#brand)">360</tspan></text>
+<text x="28" y="94" class="s" font-size="14.5" fill="#cbd5e1">Shop app for Indian businesses:</text>
+<text x="28" y="114" class="s" font-size="14.5" fill="#cbd5e1">GST billing, stock and udhaar</text>
+<rect x="28" y="132" width="108" height="25" rx="12.5" fill="#ffffff" fill-opacity=".07" stroke="#ff8a1f" stroke-opacity=".55"/><text x="82" y="149" text-anchor="middle" class="s" font-size="12" font-weight="700" fill="#fde68a">60 REST APIs</text>
+<rect x="28" y="165" width="108" height="25" rx="12.5" fill="#ffffff" fill-opacity=".07" stroke="#ff8a1f" stroke-opacity=".55"/><text x="82" y="182" text-anchor="middle" class="s" font-size="12" font-weight="700" fill="#fde68a">10 languages</text>
+<rect x="28" y="198" width="118" height="25" rx="12.5" fill="#ffffff" fill-opacity=".07" stroke="#ff8a1f" stroke-opacity=".55"/><text x="87" y="215" text-anchor="middle" class="s" font-size="12" font-weight="700" fill="#fde68a">Tesseract OCR</text>
+<text x="28" y="254" class="m" font-size="11.5" fill="#94a3b8">React · TypeScript · PostgreSQL · Prisma</text>
+<g transform="translate(-209 0) scale(.71)"><rect x="712" y="48" width="258" height="18" rx="9" fill="#1f2937" stroke="#374151"/><circle cx="956" cy="57" r="3.5" fill="#22c55e" class="glow"/>
 <g clip-path="url(#paper)">
 <path d="M 732 62 L 950 62 L 950 280 L 945 282 L 935 276 L 925 282 L 915 276 L 905 282 L 895 276 L 885 282 L 875 276 L 865 282 L 855 276 L 845 282 L 835 276 L 825 282 L 815 276 L 805 282 L 795 276 L 785 282 L 775 276 L 765 282 L 755 276 L 745 282 L 735 276 L 732 280 Z" fill="#fffdf7"/>
 <text x="841" y="88" text-anchor="middle" class="m" font-size="12" font-weight="700" fill="#111827">TAX INVOICE</text>
@@ -69,7 +62,6 @@
 <text x="746" y="208" class="m" font-size="10" fill="#6b7280">incl. GST ₹37.38</text>
 <rect x="781" y="222" width="120" height="26" rx="13" fill="#dcfce7"/><text x="841" y="240" text-anchor="middle" class="s" font-size="12" font-weight="700" fill="#15803d">✓ Paid via UPI</text>
 </g>
-<g class="coin" style="animation-delay:0s"><circle cx="704" cy="270" r="13" fill="url(#brand)"/><text x="704" y="275" text-anchor="middle" class="s" font-size="14" font-weight="800" fill="#7c2d12">₹</text></g>
-<g class="coin" style="animation-delay:1.4s"><circle cx="984" cy="270" r="13" fill="url(#brand)"/><text x="984" y="275" text-anchor="middle" class="s" font-size="14" font-weight="800" fill="#7c2d12">₹</text></g>
-<g class="coin" style="animation-delay:2.7s"><circle cx="704" cy="270" r="13" fill="url(#brand)"/><text x="704" y="275" text-anchor="middle" class="s" font-size="14" font-weight="800" fill="#7c2d12">₹</text></g>
+</g>
+<g class="arrow"><text x="462" y="254" text-anchor="end" class="s" font-size="13" font-weight="700" fill="#fbbf24">View repo →</text></g>
 </g></svg>

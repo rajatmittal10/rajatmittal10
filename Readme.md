@@ -24,10 +24,8 @@
   <a href="https://github.com/rajatmittal10/Esaathi"><img src="./assets/card-esaathi.svg" width="100%" alt="eSaathi" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/rajatmittal10/Dukaandar360"><img src="./assets/card-dukaandar360.svg" width="100%" alt="Dukaandar360" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/rajatmittal10/Reels-Style-Video-Food-Integration"><img src="./assets/card-foodview.svg" width="100%" alt="Food View" /></a>
+  <a href="https://github.com/rajatmittal10/Dukaandar360"><img src="./assets/card-dukaandar360.svg" width="49%" alt="Dukaandar360" /></a>
+  <a href="https://github.com/rajatmittal10/Reels-Style-Video-Food-Integration"><img src="./assets/card-foodview.svg" width="49%" alt="Food View" /></a>
 </p>
 
 ## 💼 Experience
